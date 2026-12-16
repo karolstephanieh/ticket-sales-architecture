@@ -11,7 +11,8 @@ The main goal is to ensure that the system can handle high traffic, maintain a f
 
 ## Architecture
 
-![Ticket Sales Architecture](./ticket_sales.png)
+<img width="1614" height="880" alt="ticket_sales" src="https://github.com/user-attachments/assets/f3d05bbf-b567-488f-96d9-ddbee57e9aee" />
+
 
 ## Main Ideas
 
